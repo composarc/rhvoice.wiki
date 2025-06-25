@@ -17,6 +17,8 @@ CÅSAностРÄ კასანაშტრე, ზოგი კოზან�
 Д'вÅ℞итектОРРноЯRლი b.
 
 ___
+
+https://rhvoice.org/ka-voices/
 ___
 
 https://composarc.github.io/rhvoice/data/voices/kiko/attrib.html
