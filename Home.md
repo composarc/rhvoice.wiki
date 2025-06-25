@@ -1,8 +1,23 @@
 [Welcome to the rhvoice wiki!
 ](https://github.com/composarc/rhvoice/wiki/Home)
 
+Rel.: https://github.com/composarc/rhvoice/releases/tag/2.5.2
 
 
+win insta.
+
+with english, georgian, ღРублиЯRноРრ (ღრუბლიანორრ)
+
+ღРублиЯRноРრ (ღრუბლიანორრ) = Physic Chemie d'wårdginal Pycckuü Русский ЛомоноQсов МенДеЛёв (my family gens) ...
+
+CÅSAностРÄ კასანაშტრე, ზოგი კოზანოსტრად ჰკითჰულობს ;)
+
+ნიშნავს სახლი ჩვენი ხისა ვოდა ჰე ...
+
+Д'вÅ℞итектОРРноЯRლი b.
+
+___
+___
 
 https://composarc.github.io/rhvoice/data/voices/kiko/attrib.html
 
