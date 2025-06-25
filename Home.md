@@ -1,4 +1,4 @@
-[Welcome to the rhvoice wiki!
+[Welcome to the rhvoice_ComPosarc wiki!
 ](https://github.com/composarc/rhvoice/wiki/Home)
 
 Rel.: https://github.com/composarc/rhvoice/releases/tag/2.5.2
