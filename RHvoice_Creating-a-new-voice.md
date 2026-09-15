@@ -1,3 +1,6 @@
+[RHvoice_Creating a new voice](https://github.com/composarc/rhvoice/wiki/RHvoice_Creating-a-new-voice)
+
+
 # Introduction
 This tutorial is a detailed guide of creating new voice for RHVoice synthesizer.
 It assumes that user has some practical skills regarding command-line environments, copying and editing files, and so on.
