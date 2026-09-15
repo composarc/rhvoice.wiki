@@ -1,3 +1,6 @@
+[RHvoice_Publishing‐a‐voice](https://github.com/composarc/rhvoice/wiki/RHvoice_Publishing%E2%80%90a%E2%80%90voice)
+
+
 This page is for contributors of new voices. It outlines the steps you
 need to take to make your voice available to users. Links to more
 detailed descriptions are also given.
