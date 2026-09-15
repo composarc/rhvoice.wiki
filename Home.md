@@ -3,6 +3,7 @@
 
 Rel.: https://github.com/composarc/rhvoice/releases/tag/2.5.2
 
+<img width="885" height="418" alt="image" src="https://github.com/user-attachments/assets/f61eef67-a224-447c-ac36-0ff44e074b19" />
 
 win insta.
 
